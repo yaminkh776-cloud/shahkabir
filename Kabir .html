@@ -1,0 +1,1391 @@
+<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shah Kabir - Fresh Groceries Delivered</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;900&amp;family=Be+Vietnam+Pro:wght@400&amp;family=Inter:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#131313",
+                        "surface-bright": "#393939",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#b2f746",
+                        "tertiary-container": "#7fbd00",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#005321",
+                        "tertiary": "#98da28",
+                        "outline": "#869585",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#334f00",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-container": "#474746",
+                        "tertiary-fixed-dim": "#98da27",
+                        "primary-fixed-dim": "#4ae176",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "primary-container": "#22c55e",
+                        "surface-container": "#201f1f",
+                        "surface-tint": "#4ae176",
+                        "secondary": "#c8c6c5",
+                        "outline-variant": "#3d4a3d",
+                        "inverse-primary": "#006e2f",
+                        "surface-dim": "#131313",
+                        "on-tertiary": "#213600",
+                        "on-primary": "#003915",
+                        "surface-variant": "#353534",
+                        "primary-fixed": "#6bff8f",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface-variant": "#bccbb9",
+                        "surface": "#131313",
+                        "primary": "#4be277",
+                        "inverse-on-surface": "#313030",
+                        "on-primary-container": "#004b1e",
+                        "on-secondary": "#303030",
+                        "on-tertiary-container": "#2d4700",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#121f00",
+                        "surface-container-highest": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xl": "80px",
+                        "base": "8px",
+                        "margin": "32px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Epilogue"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Epilogue"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "h1": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h2": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(75, 226, 119, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col font-body-md antialiased">
+<!-- TopNavBar -->
+<nav class="bg-zinc-950/80 backdrop-blur-md sticky top-0 w-full z-50 border-b border-white/10 shadow-2xl shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+<a class="text-2xl font-black tracking-tighter text-white font-epilogue antialiased" href="#">Shah Kabir</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-green-500 border-b-2 border-green-500 pb-1 font-bold font-h3 text-h3 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Home</a>
+<a class="text-zinc-400 hover:text-white font-medium font-h3 text-h3 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Shop</a>
+<a class="text-zinc-400 hover:text-white font-medium font-h3 text-h3 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">About Us</a>
+<a class="text-zinc-400 hover:text-white font-medium font-h3 text-h3 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-6">
+<button aria-label="shopping_cart" class="text-green-500 dark:text-green-500 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button aria-label="person" class="text-green-500 dark:text-green-500 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined">person</span>
+</button>
+<button aria-label="menu" class="md:hidden text-green-500 hover:text-green-400">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover opacity-40" data-alt="Dark, moody overhead shot of fresh organic vegetables and fruits on a slate surface with dramatic spotlight lighting, rich greens and vibrant reds" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaXleD0ptM2UhXEcrHr2rb0uea_Y5OXGTw2BbAsBufKCFYGgHxMH6zPJtM3exoUJRUHG-IzQYf0FwJJDY7kWgUma8qXTT4dMZaULanxUPxjN4G5pdCDkJ-z55Y_0waFuwrYMFMlR3FbHOh3ojxWzH95l5rFolp4nY6RDoh0zvf8bklynGfTYmXnpRvrsbtPSn7-8UfxdoZx-toGgfgL8MzBuYp4k_6ZpuGYmsZJwEe5HKb46vrBcPcwLEf2AxYrmffrfK8VEKaUMOt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-6 max-w-4xl mx-auto flex flex-col items-center">
+<span class="inline-block py-1 px-3 rounded-full bg-tertiary text-on-tertiary font-label-sm text-label-sm uppercase mb-6 shadow-[0_0_15px_rgba(152,218,40,0.4)]">Premium Quality Selection</span>
+<h1 class="font-h1 text-h1 text-white mb-6 text-glow leading-tight">Fresh Groceries Delivered to Your Doorstep</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">Experience the exclusive midnight market of organic produce, curated dairy, and artisanal snacks. Uncompromising freshness, handled with care.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="bg-primary text-on-primary font-h3 text-h3 py-4 px-8 rounded-lg hover:bg-primary-fixed-dim transition-all duration-300 shadow-[0_0_20px_rgba(75,226,119,0.3)] active:scale-95 flex items-center justify-center gap-2">
+                        Shop Now <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="glass-panel text-white font-h3 text-h3 py-4 px-8 rounded-lg hover:bg-surface-bright transition-all duration-300 active:scale-95">
+                        Explore Categories
+                    </button>
+</div>
+</div>
+</section>
+<!-- Freshness Indicator (Custom Component) -->
+<div class="w-full h-1 bg-gradient-to-r from-primary to-tertiary"></div>
+<!-- Categories Section (Bento Grid) -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-h2 text-h2 text-white mb-2">Curated Aisles</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Explore our meticulously sourced categories.</p>
+</div>
+<a class="text-primary hover:text-primary-fixed-dim font-label-sm text-label-sm uppercase flex items-center gap-1 transition-colors" href="#">View All <span class="material-symbols-outlined text-sm">chevron_right</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 auto-rows-[250px]">
+<!-- Fruits -->
+<a class="relative rounded-xl overflow-hidden group col-span-1 md:col-span-2 row-span-1 glass-panel hover:bg-surface-bright transition-all duration-500 shadow-[0_0_30px_rgba(0,0,0,0.5)]" href="#">
+<div class="absolute inset-0">
+<img alt="Fruits" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Close up of vibrant citrus fruits and berries glowing under dramatic lighting against a dark background, condensation drops visible" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDod47Am832xe8bALar_xFI70oNKTaVB-_YekLQjHpMc0vtRaLuKY_jOKlLcnPAP1FxOaDKlmD1gb4Vcv4u9W48QvGvJ3o3UP4GTr0qnJuExuiDeUyWzHcGyGf45fRgn3v7cw5DvbkHrCqHnyvQBJsdIRt4Tx5PNivQAsL_vg0A1VtvNt_aW8tM6I5e9JbVv2REBMp6K6SFM_5gN0ZLpFie0kf7_SenYaK7YvcJGsK1Wsc1InZDJSlINlcFWFLrvc7-TbeSnHmEZrdj"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h3 class="font-h3 text-h3 text-white mb-1 group-hover:text-primary transition-colors">Orchard Fruits</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center justify-between">Seasonal &amp; Exotic <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transform translate-x-[-10px] group-hover:translate-x-0 transition-all duration-300">arrow_forward</span></p>
+</div>
+</a>
+<!-- Vegetables -->
+<a class="relative rounded-xl overflow-hidden group col-span-1 row-span-2 glass-panel hover:bg-surface-bright transition-all duration-500 shadow-[0_0_30px_rgba(0,0,0,0.5)]" href="#">
+<div class="absolute inset-0">
+<img alt="Vegetables" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Moody shot of crisp leafy greens, asparagus, and dark leafy vegetables with water droplets reflecting spotlight, dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDldCSCQ17mqCZiGecYm-H7EpA1OzpmiqvGbPyuYk8SnsotlNa0WefPWoM0TAFeTAtCMIRtWK-0YvhVmFg1lxM7XQvm_X-OMGPwwo0wYFuHfJC7uvyJJtDUAfg3sWaK5W0d4pavSNhfOvguq7DDVw_jSfDPWfNu1Dgyp3KykdvOBXRu08_K1kB3otrlFBs_aqjcaM8ckXH2t8wdDO9qPciO43tkee8jFHVcrhaYReec2irTMcnCLbrbLwVVvAHTlqhFavYPBvFCETb0"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-8 w-full">
+<h3 class="font-h3 text-h3 text-white mb-1 group-hover:text-primary transition-colors">Crisp Vegetables</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center justify-between">Farm Fresh <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transform translate-x-[-10px] group-hover:translate-x-0 transition-all duration-300">arrow_forward</span></p>
+</div>
+</a>
+<!-- Dairy -->
+<a class="relative rounded-xl overflow-hidden group col-span-1 row-span-1 glass-panel hover:bg-surface-bright transition-all duration-500 shadow-[0_0_30px_rgba(0,0,0,0.5)]" href="#">
+<div class="absolute inset-0">
+<img alt="Dairy" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Artisanal cheese wheel and glass bottle of milk on dark slate countertop, soft rim lighting emphasizing textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCumGlufODForR6FrLprDIjofIgDb1rCZT1ziU9-taStRgnyMpahGWy5r6si81XhJ46kGn4fPzhsqYusnzyyiqx28Ge_E5EQjaj5pI_kmKfxhhNXTF_Tk24mxqB2kqaX-WVNmdv8jhtGj_o1vsS86M5UcDstMmVQailmc-Z23whMNubeDJmJv4TJzea2Yw7fQE1iqWujsbta_zHTgbQ3zuprVLmFfIRP4vPMTk8lhwDcc5LoaZPJw0RCmQnaaEMTbUgOxOieBVz-ad1"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<h3 class="font-h3 text-h3 text-white mb-1 group-hover:text-primary transition-colors">Premium Dairy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center justify-between">Organic Sourced <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transform translate-x-[-10px] group-hover:translate-x-0 transition-all duration-300">arrow_forward</span></p>
+</div>
+</a>
+<!-- Beverages -->
+<a class="relative rounded-xl overflow-hidden group col-span-1 row-span-1 glass-panel hover:bg-surface-bright transition-all duration-500 shadow-[0_0_30px_rgba(0,0,0,0.5)]" href="#">
+<div class="absolute inset-0">
+<img alt="Beverages" class="w-full h-full object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-700" data-alt="Cold pressed juices in minimalist glass bottles resting on dark wet stone, vibrant colors popping against shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfy0cc71-1rLsuwA4nHpn9m0GuZjB6fcfSmBNY_13gdSiwzPPT5FncrFb1-BqNqsAQGbg4e0KXBl47JRg82Qys-N637oMgp-81ZM-cAqMl85ifdjgUWyR0E600FgyZdvaCoY04eDPOCxgcFM0Yg13p0G81Ehfiqs4-hJkaeLmy88FNz9UD_NJ3K4y9KmWofoMSzwWmyghNj4UA8-nNDNXX0uw86JIfiS0eeBZwlhHScYIn8NZ9KS0EWhC7uyNryN5oLz2TasCU_E7I"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-background/90 via-background/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-6 w-full">
+<h3 class="font-h3 text-h3 text-white mb-1 group-hover:text-primary transition-colors">Cold Beverages</h3>
+<p class="font-body-md text-body-md text-on-surface-variant flex items-center justify-between">Juices &amp; Elixirs <span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transform translate-x-[-10px] group-hover:translate-x-0 transition-all duration-300">arrow_forward</span></p>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-950 w-full border-t border-white/5 divide-y divide-white/5">
+<div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-1">
+<span class="text-xl font-bold text-white mb-4 block font-epilogue text-sm">Shah Kabir</span>
+<p class="font-body-md text-body-md text-zinc-500 opacity-80 hover:opacity-100 hover:text-white transition-colors">Nocturnal Freshness. Premium groceries delivered with uncompromising quality.</p>
+</div>
+<div class="col-span-1 md:col-span-3 flex flex-wrap gap-8 md:justify-end">
+<a class="text-zinc-500 font-epilogue text-sm hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-zinc-500 font-epilogue text-sm hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-zinc-500 font-epilogue text-sm hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Shipping Info</a>
+<a class="text-zinc-500 font-epilogue text-sm hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Returns</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 py-6 text-center">
+<p class="font-epilogue text-sm text-zinc-500 opacity-80">© 2024 Shah Kabir Grocery Store. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
+
+<!-- Home Page (Dark) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Shop - Shah Kabir Grocery Store</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@600;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Inter:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#131313",
+                        "surface-bright": "#393939",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#b2f746",
+                        "tertiary-container": "#7fbd00",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#005321",
+                        "tertiary": "#98da28",
+                        "outline": "#869585",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#334f00",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-container": "#474746",
+                        "tertiary-fixed-dim": "#98da27",
+                        "primary-fixed-dim": "#4ae176",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "primary-container": "#22c55e",
+                        "surface-container": "#201f1f",
+                        "surface-tint": "#4ae176",
+                        "secondary": "#c8c6c5",
+                        "outline-variant": "#3d4a3d",
+                        "inverse-primary": "#006e2f",
+                        "surface-dim": "#131313",
+                        "on-tertiary": "#213600",
+                        "on-primary": "#003915",
+                        "surface-variant": "#353534",
+                        "primary-fixed": "#6bff8f",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface-variant": "#bccbb9",
+                        "surface": "#131313",
+                        "primary": "#4be277",
+                        "inverse-on-surface": "#313030",
+                        "on-primary-container": "#004b1e",
+                        "on-secondary": "#303030",
+                        "on-tertiary-container": "#2d4700",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#121f00",
+                        "surface-container-highest": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xl": "80px",
+                        "base": "8px",
+                        "margin": "32px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Epilogue"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Epilogue"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "h1": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h2": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 40px rgba(75, 226, 119, 0.05);
+        }
+        .freshness-gradient {
+            background: linear-gradient(90deg, #4be277 0%, #98da28 100%);
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col font-body-md selection:bg-primary selection:text-on-primary">
+<!-- TopNavBar Component -->
+<nav class="bg-zinc-950/80 backdrop-blur-md text-green-500 dark:text-green-500 font-epilogue antialiased sticky top-0 w-full z-50 border-b border-white/10 shadow-2xl shadow-green-900/5">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+<div class="text-2xl font-black tracking-tighter text-white">Shah Kabir</div>
+<div class="hidden md:flex space-x-8">
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Home</a>
+<a class="text-green-500 border-b-2 border-green-500 pb-1 font-bold hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Shop</a>
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">About Us</a>
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="text-zinc-400 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200 flex items-center justify-center p-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">shopping_cart</span>
+</button>
+<button class="text-zinc-400 hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200 flex items-center justify-center p-2">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col md:flex-row w-full max-w-7xl mx-auto px-4 md:px-6 py-8 gap-gutter">
+<!-- Sidebar Filters (Web) / Bottom Sheet (Mobile - simplified for this view) -->
+<aside class="w-full md:w-64 flex-shrink-0 space-y-8 hidden md:block">
+<div class="sticky top-24">
+<h2 class="font-h3 text-h3 text-on-surface mb-6">Filters</h2>
+<!-- Category Filter -->
+<div class="mb-8">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-4">Category</h3>
+<div class="space-y-3">
+<label class="flex items-center space-x-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant group-hover:border-primary flex items-center justify-center bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-[14px] text-primary opacity-100" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">All Fresh Produce</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant group-hover:border-primary flex items-center justify-center bg-surface-container-high transition-colors">
+<!-- Checkbox empty state -->
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface transition-colors">Organic Vegetables</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant group-hover:border-primary flex items-center justify-center bg-surface-container-high transition-colors">
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface transition-colors">Seasonal Fruits</span>
+</label>
+<label class="flex items-center space-x-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border border-outline-variant group-hover:border-primary flex items-center justify-center bg-surface-container-high transition-colors">
+</div>
+<span class="font-body-md text-body-md text-on-surface-variant group-hover:text-on-surface transition-colors">Artisan Breads</span>
+</label>
+</div>
+</div>
+<!-- Price Range Filter -->
+<div class="mb-8">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-4">Price Range</h3>
+<div class="space-y-4">
+<input class="w-full h-1 bg-surface-container-highest rounded-full appearance-none cursor-pointer accent-primary" max="100" min="0" type="range" value="50"/>
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>$0</span>
+<span>$100+</span>
+</div>
+</div>
+</div>
+</div>
+</aside>
+<!-- Product Grid Area -->
+<div class="flex-grow flex flex-col">
+<!-- Grid Header / Active Filters -->
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 gap-4">
+<h1 class="font-h2 text-h2 text-on-surface">Fresh Produce</h1>
+<div class="flex items-center space-x-2">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sort by:</span>
+<button class="flex items-center space-x-1 glass-panel px-3 py-1.5 rounded-full hover:bg-surface-container-high transition-colors">
+<span class="font-label-sm text-label-sm text-on-surface">Popularity</span>
+<span class="material-symbols-outlined text-[16px] text-on-surface">expand_more</span>
+</button>
+</div>
+</div>
+<!-- Bento-style Product Grid -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Product Card 1 (Featured/Large) -->
+<div class="col-span-1 sm:col-span-2 lg:col-span-2 row-span-2 group bg-[#1E1E1E] rounded-xl overflow-hidden ambient-shadow transition-all duration-300 hover:bg-surface-container hover:shadow-[0_0_20px_rgba(75,226,119,0.1)] relative flex flex-col">
+<div class="absolute top-4 left-4 z-10 flex space-x-2">
+<span class="bg-tertiary text-on-tertiary font-label-sm text-label-sm px-2 py-1 rounded-sm uppercase tracking-wider">Organic</span>
+<span class="glass-panel text-on-surface font-label-sm text-label-sm px-2 py-1 rounded-sm flex items-center"><span class="material-symbols-outlined text-[14px] mr-1 text-primary" style="font-variation-settings: 'FILL' 1;">star</span> 4.9</span>
+</div>
+<div class="relative h-64 sm:h-80 w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Heirloom Tomatoes" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90" data-alt="Close-up of vibrant red, green, and yellow heirloom tomatoes on a dark slate surface, spotlight lighting, water drops" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGIQ7mzu_AtZ4xsAEy_vnY6sf5cTaWeTTn2BoRrKoC_vo1KINSsEheKHorBgFGLuyIGePM9xxB2CHcgc7hd0rPkLvbGFTrHXZlOWfVJBU2KlDApZGY8HYVKGJIG0zZzto6IQRh1E8py3GfKLxs6qIopT7fcepaXeIuNK7eO3_WgiHY8FZWyo_vBv8BAlK8O4SMXCkeo5d4Cc_eaGcgXZvTYdl0ecjSLGKvShIY6llsCOTfXjenNSIeH7Qe7CmFyYL1Ka8wWT_oeb4E"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1E1E1E] via-transparent to-transparent"></div>
+</div>
+<div class="p-6 flex flex-col flex-grow justify-end">
+<div class="flex justify-between items-end mb-4">
+<div>
+<h3 class="font-h3 text-h3 text-on-surface mb-1">Heirloom Tomatoes</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Local Farm \u2022 1 lb</p>
+</div>
+<span class="font-h2 text-h2 text-primary">$6.99</span>
+</div>
+<!-- Freshness Gauge -->
+<div class="mb-4">
+<div class="flex justify-between font-label-sm text-label-sm text-on-surface-variant mb-1">
+<span>Peak Season</span>
+<span>High</span>
+</div>
+<div class="h-1 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full w-[85%] freshness-gradient rounded-full"></div>
+</div>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-sm text-label-sm py-3 rounded-lg uppercase tracking-wider hover:bg-primary-fixed transition-colors flex justify-center items-center">
+                            Add to Cart <span class="material-symbols-outlined ml-2 text-[18px]">shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product Card 2 -->
+<div class="col-span-1 group bg-[#1E1E1E] rounded-xl overflow-hidden transition-all duration-300 hover:bg-surface-container hover:shadow-[0_0_15px_rgba(75,226,119,0.08)] flex flex-col">
+<div class="relative h-48 w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Avocados" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Halved fresh avocado with pit and whole avocado on dark textured background, studio lighting highlighting the green flesh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGOeZK5HtDzrnKs80gHBtL16egvKfp73wFPm6NU_m-QKbMBd6KQq7J0qgpt1UdwppnEQ09gBdjOCZbDjuNoZ-eDs14_DFSbDqgMza2v_hTvLgai2vhxBLNcuMvpdCWrF44IH_iSCHUlUo_2dWCodUn9u4vx1enD3RP7CywMF1Ri34vfeNni9XnwEtT8d0qUbVFUKCeevTM5DJ6k40A2ZyYZUdaTBVrIWt13GQHNDeTKp9NsviJTqmsA0-h1d7bAUUU94NCHCSHmibB"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1E1E1E] to-transparent"></div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-body-lg text-body-lg text-on-surface font-semibold mb-1">Hass Avocados</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-3">Mexico \u2022 2 pack</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-h3 text-h3 text-primary">$4.50</span>
+<button class="bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface p-2 rounded-full transition-colors border border-outline-variant hover:border-primary">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Product Card 3 -->
+<div class="col-span-1 group bg-[#1E1E1E] rounded-xl overflow-hidden transition-all duration-300 hover:bg-surface-container hover:shadow-[0_0_15px_rgba(75,226,119,0.08)] flex flex-col">
+<div class="absolute top-3 left-3 z-10">
+<span class="bg-tertiary text-on-tertiary font-label-sm text-label-sm px-2 py-0.5 rounded-sm uppercase text-[10px]">New</span>
+</div>
+<div class="relative h-48 w-full overflow-hidden bg-surface-container-lowest">
+<img alt="Sourdough Loaf" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80" data-alt="Artisan sourdough bread boule with scored crust on dark wood board, flour dusting, side light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC7ZUitBEtCTbIEc4PHhRNIZIJEeNdimpW6p0SYAr5mDycSefl_5hR-R2WPOVWu2wF3xx6wIySr7nsdqlqXEVqvAhB3N8LXCgqo4MzJsIffvC5IEbF1i4ZZfEuHrBR-o07VigFXrrzPFv4D_m156qb-6Nm0ZLFpNpnen5FNU90wwbzi_bvLDdt92-hoz5T-aKk0AoUO8B5wY9g8Et1dvbFRk5q07-cO9efEvoSn3FxAVCM5AqU7BtOgj4BCWfBMR_JqEC5X1YLYqcDY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-[#1E1E1E] to-transparent"></div>
+</div>
+<div class="p-4 flex flex-col flex-grow">
+<h3 class="font-body-lg text-body-lg text-on-surface font-semibold mb-1">Artisan Sourdough</h3>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm mb-3">Bakery \u2022 1 Loaf</p>
+<div class="flex justify-between items-center mt-auto">
+<span class="font-h3 text-h3 text-primary">$8.00</span>
+<button class="bg-surface-container-high hover:bg-primary hover:text-on-primary text-on-surface p-2 rounded-full transition-colors border border-outline-variant hover:border-primary">
+<span class="material-symbols-outlined text-[20px]">add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component -->
+<footer class="bg-zinc-950 text-green-500 dark:text-green-500 font-epilogue text-sm w-full border-t border-white/5 divide-y divide-white/5 shadow-none mt-auto">
+<div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-1">
+<span class="text-xl font-bold text-white mb-4 block opacity-80 hover:opacity-100 transition-opacity">Shah Kabir</span>
+<p class="text-zinc-500 mt-2 opacity-80 hover:opacity-100 transition-opacity">\u00a9 2024 Shah Kabir Grocery Store. All rights reserved.</p>
+</div>
+<div class="flex flex-col space-y-2">
+<h4 class="font-semibold text-white mb-2">Legal</h4>
+<a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+</div>
+<div class="flex flex-col space-y-2">
+<h4 class="font-semibold text-white mb-2">Support</h4>
+<a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Shipping Info</a>
+<a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Returns</a>
+</div>
+</div>
+</footer>
+</body></html>
+
+<!-- Shop Page (Dark) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us - Shah Kabir</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;900&amp;family=Be+Vietnam+Pro:wght@400;600&amp;family=Inter:wght@600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#131313",
+                      "surface-bright": "#393939",
+                      "error-container": "#93000a",
+                      "tertiary-fixed": "#b2f746",
+                      "tertiary-container": "#7fbd00",
+                      "surface-container-low": "#1c1b1b",
+                      "on-error-container": "#ffdad6",
+                      "secondary-fixed": "#e5e2e1",
+                      "on-primary-fixed-variant": "#005321",
+                      "tertiary": "#98da28",
+                      "outline": "#869585",
+                      "on-secondary-fixed": "#1b1b1c",
+                      "on-secondary-container": "#b7b5b4",
+                      "on-primary-fixed": "#002109",
+                      "on-tertiary-fixed-variant": "#334f00",
+                      "on-secondary-fixed-variant": "#474746",
+                      "on-surface": "#e5e2e1",
+                      "surface-container-lowest": "#0e0e0e",
+                      "secondary-container": "#474746",
+                      "tertiary-fixed-dim": "#98da27",
+                      "primary-fixed-dim": "#4ae176",
+                      "secondary-fixed-dim": "#c8c6c5",
+                      "error": "#ffb4ab",
+                      "primary-container": "#22c55e",
+                      "surface-container": "#201f1f",
+                      "surface-tint": "#4ae176",
+                      "secondary": "#c8c6c5",
+                      "outline-variant": "#3d4a3d",
+                      "inverse-primary": "#006e2f",
+                      "surface-dim": "#131313",
+                      "on-tertiary": "#213600",
+                      "on-primary": "#003915",
+                      "surface-variant": "#353534",
+                      "primary-fixed": "#6bff8f",
+                      "on-background": "#e5e2e1",
+                      "surface-container-high": "#2a2a2a",
+                      "on-surface-variant": "#bccbb9",
+                      "surface": "#131313",
+                      "primary": "#4be277",
+                      "inverse-on-surface": "#313030",
+                      "on-primary-container": "#004b1e",
+                      "on-secondary": "#303030",
+                      "on-tertiary-container": "#2d4700",
+                      "inverse-surface": "#e5e2e1",
+                      "on-error": "#690005",
+                      "on-tertiary-fixed": "#121f00",
+                      "surface-container-highest": "#353534"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "24px",
+                      "xl": "80px",
+                      "base": "8px",
+                      "margin": "32px",
+                      "xs": "4px",
+                      "sm": "12px",
+                      "lg": "48px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "h3": [
+                              "Epilogue"
+                      ],
+                      "body-md": [
+                              "Be Vietnam Pro"
+                      ],
+                      "label-sm": [
+                              "Inter"
+                      ],
+                      "h2": [
+                              "Epilogue"
+                      ],
+                      "body-lg": [
+                              "Be Vietnam Pro"
+                      ],
+                      "h1": [
+                              "Epilogue"
+                      ]
+              },
+              "fontSize": {
+                      "h3": [
+                              "24px",
+                              {
+                                      "lineHeight": "1.3",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "1.5",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "1",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "h2": [
+                              "32px",
+                              {
+                                      "lineHeight": "1.2",
+                                      "letterSpacing": "-0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "1.6",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "h1": [
+                              "48px",
+                              {
+                                      "lineHeight": "1.1",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ]
+              }
+            },
+          }
+        }
+      </script>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="bg-zinc-950/80 backdrop-blur-md sticky top-0 w-full z-50 border-b border-white/10 shadow-2xl shadow-green-900/5 font-epilogue antialiased">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+<a class="text-2xl font-black tracking-tighter text-white" href="#">Shah Kabir</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Home</a>
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Shop</a>
+<a class="text-green-500 border-b-2 border-green-500 pb-1 font-bold hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">About Us</a>
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">shopping_cart</span>
+</button>
+<button class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined text-[24px]">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[716px] flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-surface-container-lowest/50 to-background z-10"></div>
+<img alt="Fresh produce background" class="absolute inset-0 w-full h-full object-cover opacity-40" data-alt="Macro photography of dew drops on fresh, vibrant green organic kale leaves under soft spotlighting, dark moody background, high end culinary aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjs59hFnBD0hVDsnXLRXrlkTuwYt1dgQE0CX9QQkMHzKYz1fPULv-W3r2qoD3leIn-LZQMxn2h5vOHcjbSgrnMUTYy2kDsJyzdNlKCa_1F9sclkuRIpSRh0DRugEoWuOw5N-CqAyxImdE6bYdM1ADhZe0lkmeIAt4WFZJJDTQDoYZaZzKCYE8YBY1KqzAYaW7kuQROUynVeg1bFAhIbgsYyRMLfM32-oywBfEw-rIDwIbWi9ATwXRd1L8tzt7Jh6Es4ar_AtVUNSxw"/>
+<div class="relative z-20 max-w-4xl mx-auto px-6 text-center space-y-md">
+<div class="inline-flex items-center gap-2 px-sm py-xs rounded-full bg-surface-container-high/80 backdrop-blur-md border border-white/10 mb-sm">
+<span class="material-symbols-outlined text-tertiary text-[16px]" style="font-variation-settings: 'FILL' 1;">eco</span>
+<span class="font-label-sm text-label-sm text-tertiary uppercase tracking-widest">Est. 2024</span>
+</div>
+<h1 class="font-h1 text-h1 text-on-background drop-shadow-2xl">The Pursuit of<br/><span class="text-primary">Nocturnal Freshness</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Curating the world's finest organic produce for the discerning palate. A midnight market experience where quality meets luxury.
+                </p>
+</div>
+</section>
+<!-- The Freshness Narrative -->
+<section class="max-w-7xl mx-auto px-6 py-xl">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-5 space-y-md">
+<h2 class="font-h2 text-h2 text-on-background">Rooted in<br/>Uncompromising Quality.</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        At Shah Kabir, we believe that true luxury lies in the purity of the source. We partner exclusively with sustainable, small-batch farms that share our obsession with freshness.
+                    </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                        Every leaf, every fruit, every artisan good that enters our curated selection undergoes rigorous sensory evaluation. We don't just sell groceries; we provide culinary inspiration.
+                    </p>
+<div class="pt-sm">
+<button class="bg-primary-container text-on-primary-container px-md py-sm rounded-DEFAULT font-label-sm text-label-sm uppercase hover:bg-primary transition-colors">
+                            Explore Our Sourcing
+                        </button>
+</div>
+</div>
+<div class="md:col-span-7 relative">
+<div class="absolute inset-0 bg-primary/5 blur-3xl rounded-full"></div>
+<div class="relative bg-surface-container-high rounded-xl overflow-hidden border border-white/5 shadow-2xl shadow-primary/5 h-[500px]">
+<img alt="Artisan sourcing" class="w-full h-full object-cover" data-alt="Close up portrait of an artisan farmer's hands holding freshly harvested heirloom tomatoes, dramatic lighting, dark earthy background, premium farm to table narrative" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrgmzsW4Facn2y0vDxYhKJjsTv6FCCfUYBDMbrwhqKc1sJz1UYY56yLE1m3vJv042lTZz-uWuSE3rY_EvhE4QY9BDHJ9auNltIteA_9w3q20wWXXIB324kyUpTs04a0c_flMrGH_Nbw5QCGZLJ4MyPO-tzjbkJseFo4A42Ooiq866XD4RMY7uo8Ha05k6ECuHlP-xByHCRC2Ls8NAB17S-2znPNGJl6y4-_YwVdMB48TOn9BgmqTMZRpj1VqCFovU66xFbsIhMwqv9"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Values Bento Grid -->
+<section class="max-w-7xl mx-auto px-6 py-xl">
+<div class="text-center mb-lg space-y-sm">
+<h2 class="font-h2 text-h2 text-on-background">Our Pillars</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">The principles that guide our curation process.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container rounded-lg p-md border border-white/5 hover:border-primary/30 hover:bg-surface-bright transition-all duration-300 group">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[24px]">verified</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-background mb-sm">Certified Organic</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">We prioritize products cultivated without synthetic pesticides, ensuring absolute purity from soil to shelf.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container rounded-lg p-md border border-white/5 hover:border-primary/30 hover:bg-surface-bright transition-all duration-300 group">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[24px]">local_shipping</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-background mb-sm">Micro-Seasonal</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Our inventory adapts weekly to nature's rhythm, offering produce exactly at its peak flavor and nutritional profile.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container rounded-lg p-md border border-white/5 hover:border-primary/30 hover:bg-surface-bright transition-all duration-300 group">
+<div class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-[24px]">handshake</span>
+</div>
+<h3 class="font-h3 text-h3 text-on-background mb-sm">Direct Sourcing</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">By cutting out middlemen, we ensure fairer wages for artisans and faster transit times for unmatched freshness.</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-950 text-green-500 dark:text-green-500 font-epilogue text-sm w-full border-t border-white/5 divide-y divide-white/5 shadow-none mt-xl">
+<div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="col-span-1 md:col-span-2 space-y-4">
+<span class="text-xl font-bold text-white mb-4 block">Shah Kabir</span>
+<p class="text-zinc-500 max-w-sm">Elevating the everyday pantry. The nocturnal market for those who demand uncompromising quality and freshness.</p>
+<div class="text-zinc-500 mt-8 pt-8 border-t border-white/5">
+                    © 2024 Shah Kabir Grocery Store. All rights reserved.
+                </div>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-semibold mb-4">Explore</h4>
+<ul class="space-y-2">
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a></li>
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Terms of Service</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-semibold mb-4">Customer Care</h4>
+<ul class="space-y-2">
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Shipping Info</a></li>
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">Returns</a></li>
+</ul>
+</div>
+</div>
+</footer>
+</body></html>
+
+<!-- About Us (Dark) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us - Shah Kabir</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#131313",
+                        "surface-bright": "#393939",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#b2f746",
+                        "tertiary-container": "#7fbd00",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#005321",
+                        "tertiary": "#98da28",
+                        "outline": "#869585",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#334f00",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-container": "#474746",
+                        "tertiary-fixed-dim": "#98da27",
+                        "primary-fixed-dim": "#4ae176",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "primary-container": "#22c55e",
+                        "surface-container": "#201f1f",
+                        "surface-tint": "#4ae176",
+                        "secondary": "#c8c6c5",
+                        "outline-variant": "#3d4a3d",
+                        "inverse-primary": "#006e2f",
+                        "surface-dim": "#131313",
+                        "on-tertiary": "#213600",
+                        "on-primary": "#003915",
+                        "surface-variant": "#353534",
+                        "primary-fixed": "#6bff8f",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface-variant": "#bccbb9",
+                        "surface": "#131313",
+                        "primary": "#4be277",
+                        "inverse-on-surface": "#313030",
+                        "on-primary-container": "#004b1e",
+                        "on-secondary": "#303030",
+                        "on-tertiary-container": "#2d4700",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#121f00",
+                        "surface-container-highest": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xl": "80px",
+                        "base": "8px",
+                        "margin": "32px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Epilogue"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Epilogue"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "h1": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h2": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .ambient-glow {
+            box-shadow: 0 0 40px rgba(75, 226, 119, 0.05);
+        }
+        .input-focus-ring:focus {
+            border-color: #4be277;
+            outline: none;
+            box-shadow: 0 0 0 1px #4be277;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-zinc-950/80 backdrop-blur-md sticky top-0 w-full z-50 border-b border-white/10 shadow-2xl shadow-green-900/5 font-epilogue antialiased">
+<div class="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
+<a class="text-2xl font-black tracking-tighter text-white" href="#">Shah Kabir</a>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Home</a>
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Shop</a>
+<a class="text-zinc-400 hover:text-white font-medium hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">About Us</a>
+<a class="text-green-500 border-b-2 border-green-500 pb-1 font-bold hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center space-x-4 text-green-500 dark:text-green-500">
+<button class="hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="hover:text-green-400 transition-colors duration-300 active:scale-95 transition-transform duration-200">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+</button>
+</div>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative py-xl px-6 lg:px-md overflow-hidden flex items-center justify-center min-h-[409px]">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-20" data-alt="Dark, moody atmospheric shot of fresh organic vegetables on a rustic slate table, dramatic spotlight lighting emphasizing dewdrops and textures" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCOwAWYL7MIIRmjOzwGdzqVL3R1ZhLHtgdIyWetE7wpM9-ujII59DcbGewK-PpQ6GmaoYGJkeTtUGXh_zKnYDJVjRLGMF7J3DyA27wUgQyaMYVVs0wHenTfZ0snhritpM3B9Xb8mVMMMFZz3XyzpJBswJvBIsp1Prd5vpDOOc924IEZqnGlbJkFO9PWowgwBVR-ID9XtsI8IXEUSi5yL1FyBd37IeNXBPD6iDzq62puvsvTsVnAkAlP6wzENB11WyNXMZFNHIMlBIYZ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-3xl mx-auto text-center">
+<h1 class="font-h1 text-h1 text-on-background mb-md">Get in Touch</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Experience nocturnal freshness. Whether you have inquiries about our premium sourcing or need assistance with your curated orders, we are here to serve you.
+                </p>
+</div>
+</section>
+<!-- Contact Bento Layout -->
+<section class="max-w-7xl mx-auto px-6 lg:px-md py-lg grid grid-cols-1 lg:grid-cols-12 gap-md">
+<!-- Contact Info Panel (Left side, takes 5 cols) -->
+<div class="lg:col-span-5 flex flex-col gap-md">
+<!-- Location Card -->
+<div class="glass-panel rounded-xl p-md ambient-glow relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-3xl -mr-16 -mt-16 transition-all duration-500 group-hover:bg-primary/20"></div>
+<h3 class="font-h3 text-h3 text-on-background mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+                        Our Market
+                    </h3>
+<div class="space-y-sm text-on-surface-variant font-body-md">
+<p>128 Midnight Market Avenue<br/>Freshness District, Suite 4B<br/>New York, NY 10012</p>
+</div>
+</div>
+<!-- Hours Card -->
+<div class="glass-panel rounded-xl p-md ambient-glow relative overflow-hidden group">
+<div class="absolute bottom-0 right-0 w-32 h-32 bg-tertiary/10 rounded-full blur-3xl -mr-16 -mb-16 transition-all duration-500 group-hover:bg-tertiary/20"></div>
+<h3 class="font-h3 text-h3 text-on-background mb-md flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+                        Market Hours
+                    </h3>
+<ul class="space-y-sm font-body-md">
+<li class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="text-on-surface-variant">Mon - Fri</span>
+<span class="text-primary font-medium">8:00 AM - 11:00 PM</span>
+</li>
+<li class="flex justify-between items-center border-b border-white/5 pb-2">
+<span class="text-on-surface-variant">Saturday</span>
+<span class="text-primary font-medium">9:00 AM - 10:00 PM</span>
+</li>
+<li class="flex justify-between items-center">
+<span class="text-on-surface-variant">Sunday</span>
+<span class="text-tertiary font-medium">Closed (Restocking)</span>
+</li>
+</ul>
+</div>
+<!-- Direct Contact Card -->
+<div class="glass-panel rounded-xl p-md ambient-glow flex flex-col sm:flex-row gap-md">
+<div class="flex-1">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs">Email Us</h4>
+<a class="font-body-md text-on-background hover:text-primary transition-colors duration-300 block" href="mailto:concierge@shahkabir.com">concierge@shahkabir.com</a>
+</div>
+<div class="w-px bg-white/10 hidden sm:block"></div>
+<div class="flex-1">
+<h4 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mb-xs">Call Us</h4>
+<a class="font-body-md text-on-background hover:text-primary transition-colors duration-300 block" href="tel:+12125550199">+1 (212) 555-0199</a>
+</div>
+</div>
+</div>
+<!-- Contact Form (Right side, takes 7 cols) -->
+<div class="lg:col-span-7 glass-panel rounded-xl p-md lg:p-lg ambient-glow">
+<h2 class="font-h2 text-h2 text-on-background mb-sm">Send a Message</h2>
+<p class="font-body-md text-on-surface-variant mb-lg">We aim to respond to all inquiries within 24 hours.</p>
+<form class="space-y-md">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-background block" for="firstName">First Name</label>
+<input class="w-full bg-surface-container-high border border-white/10 rounded-lg px-4 py-3 text-on-background font-body-md input-focus-ring placeholder:text-on-surface-variant/50 transition-colors" id="firstName" placeholder="Jane" type="text"/>
+</div>
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-background block" for="lastName">Last Name</label>
+<input class="w-full bg-surface-container-high border border-white/10 rounded-lg px-4 py-3 text-on-background font-body-md input-focus-ring placeholder:text-on-surface-variant/50 transition-colors" id="lastName" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-background block" for="email">Email Address</label>
+<input class="w-full bg-surface-container-high border border-white/10 rounded-lg px-4 py-3 text-on-background font-body-md input-focus-ring placeholder:text-on-surface-variant/50 transition-colors" id="email" placeholder="jane@example.com" type="email"/>
+</div>
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-background block" for="subject">Subject</label>
+<div class="relative">
+<select class="w-full bg-surface-container-high border border-white/10 rounded-lg px-4 py-3 text-on-background font-body-md input-focus-ring appearance-none transition-colors" id="subject">
+<option value="">Select an inquiry type...</option>
+<option value="order">Order Support</option>
+<option value="sourcing">Product Sourcing</option>
+<option value="feedback">Feedback</option>
+<option value="other">Other</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<div class="space-y-base">
+<label class="font-label-sm text-label-sm text-on-background block" for="message">Message</label>
+<textarea class="w-full bg-surface-container-high border border-white/10 rounded-lg px-4 py-3 text-on-background font-body-md input-focus-ring placeholder:text-on-surface-variant/50 transition-colors resize-none" id="message" placeholder="How can we help you today?" rows="5"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-sm text-label-sm py-4 rounded-lg hover:bg-primary-fixed transition-colors duration-300 flex items-center justify-center gap-sm uppercase tracking-widest mt-lg" type="submit">
+<span>Send Message</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</form>
+</div>
+</section>
+<!-- Integrated Map Section -->
+<section class="max-w-7xl mx-auto px-6 lg:px-md pb-xl">
+<div class="w-full h-64 md:h-96 rounded-xl overflow-hidden glass-panel ambient-glow relative">
+<!-- Fallback image representing a dark-themed map -->
+<img class="w-full h-full object-cover mix-blend-luminosity opacity-40" data-alt="Abstract dark stylized city map with glowing green route lines and location pins, nocturnal high-tech aesthetic" data-location="New York City" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNfLgj-9bRJVRfSBcKdJf8mwNxYYoSpJ_oys0cgHFViLxb_dkj851DFnYdd7n6TLo0RocfhrRyjnsSZKIlyof_keYIYnFVbu62qJD68_DSp4tKeSC67iwwIQYhX-meJDsrwmgDx-vkhjP0KbCcf653xow-BgXpnPQ-OCsDqXX7hHMEW14VQuxIoIW3v8vrOZb85vtFSTLTQwGusqTSAb747uDZZ4llSuYQIlyYDnA88_GKPTl1t5dRTOJX_moTNnvLh69D5bTKyP8S"/>
+<div class="absolute inset-0 bg-background/40"></div>
+<!-- Map Overlay UI -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-surface-container-high/90 backdrop-blur-md border border-white/10 p-sm rounded-lg flex items-center gap-sm shadow-xl shadow-black/50 pointer-events-auto">
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="storefront">storefront</span>
+<div>
+<p class="font-h3 text-body-md text-on-background m-0 leading-tight">Shah Kabir Market</p>
+<p class="font-label-sm text-xs text-on-surface-variant m-0">Midnight Market Ave.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-zinc-950 w-full border-t border-white/5 divide-y divide-white/5 font-epilogue text-sm">
+<div class="max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<div class="md:col-span-2">
+<span class="text-xl font-bold text-white mb-4 block">Shah Kabir</span>
+<p class="text-zinc-500 mb-6 max-w-sm">Curating nocturnal freshness. The finest organic produce and premium pantry essentials, illuminated for your culinary needs.</p>
+<div class="flex gap-4">
+<a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100" href="#">
+<span class="material-symbols-outlined" data-icon="language">language</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-4">Support</h4>
+<ul class="space-y-3">
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100 block" href="#">Shipping Info</a></li>
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100 block" href="#">Returns</a></li>
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100 block" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-semibold mb-4">Legal</h4>
+<ul class="space-y-3">
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100 block" href="#">Privacy Policy</a></li>
+<li><a class="text-zinc-500 hover:text-white transition-colors opacity-80 hover:opacity-100 block" href="#">Terms of Service</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-6 py-6 flex flex-col md:flex-row justify-between items-center text-zinc-500">
+<p>© 2024 Shah Kabir Grocery Store. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
+
+<!-- Contact Page (Dark) -->
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Cart &amp; Checkout - Shah Kabir</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#131313",
+                        "surface-bright": "#393939",
+                        "error-container": "#93000a",
+                        "tertiary-fixed": "#b2f746",
+                        "tertiary-container": "#7fbd00",
+                        "surface-container-low": "#1c1b1b",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#e5e2e1",
+                        "on-primary-fixed-variant": "#005321",
+                        "tertiary": "#98da28",
+                        "outline": "#869585",
+                        "on-secondary-fixed": "#1b1b1c",
+                        "on-secondary-container": "#b7b5b4",
+                        "on-primary-fixed": "#002109",
+                        "on-tertiary-fixed-variant": "#334f00",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-surface": "#e5e2e1",
+                        "surface-container-lowest": "#0e0e0e",
+                        "secondary-container": "#474746",
+                        "tertiary-fixed-dim": "#98da27",
+                        "primary-fixed-dim": "#4ae176",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "primary-container": "#22c55e",
+                        "surface-container": "#201f1f",
+                        "surface-tint": "#4ae176",
+                        "secondary": "#c8c6c5",
+                        "outline-variant": "#3d4a3d",
+                        "inverse-primary": "#006e2f",
+                        "surface-dim": "#131313",
+                        "on-tertiary": "#213600",
+                        "on-primary": "#003915",
+                        "surface-variant": "#353534",
+                        "primary-fixed": "#6bff8f",
+                        "on-background": "#e5e2e1",
+                        "surface-container-high": "#2a2a2a",
+                        "on-surface-variant": "#bccbb9",
+                        "surface": "#131313",
+                        "primary": "#4be277",
+                        "inverse-on-surface": "#313030",
+                        "on-primary-container": "#004b1e",
+                        "on-secondary": "#303030",
+                        "on-tertiary-container": "#2d4700",
+                        "inverse-surface": "#e5e2e1",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed": "#121f00",
+                        "surface-container-highest": "#353534"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "24px",
+                        "xl": "80px",
+                        "base": "8px",
+                        "margin": "32px",
+                        "xs": "4px",
+                        "sm": "12px",
+                        "lg": "48px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "h3": ["Epilogue"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "label-sm": ["Inter"],
+                        "h2": ["Epilogue"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "h1": ["Epilogue"]
+                    },
+                    "fontSize": {
+                        "h3": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "h2": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "h1": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #131313; /* background */
+            color: #e5e2e1; /* on-background */
+        }
+        .glass-panel {
+            background: rgba(30, 30, 30, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .ambient-shadow {
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.5), 0 0 40px -10px rgba(75, 226, 119, 0.05);
+        }
+        .input-glass {
+            background-color: #2a2a2a;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .input-glass:focus {
+            border-color: #4be277;
+            outline: none;
+            box-shadow: 0 0 0 1px #4be277;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col font-body-md text-body-md">
+<!-- TopNavBar (Transactional Intent - Suppressed) -->
+<!-- As per instructions: "Automatic Suppression: You MUST exclude the navigation shell if the page intent is: Linear/Transactional: Login, Sign-up, Onboarding, Checkout..." -->
+<header class="w-full py-md px-6 flex justify-between items-center border-b border-white/5">
+<div class="text-h3 font-h3 text-on-background tracking-tighter font-black">Shah Kabir</div>
+<a class="text-primary hover:text-primary-fixed transition-colors flex items-center gap-2 font-label-sm text-label-sm" href="#">
+<span class="material-symbols-outlined text-[18px]">arrow_back</span>
+            Return to Shop
+        </a>
+</header>
+<main class="flex-grow w-full max-w-7xl mx-auto px-6 py-12">
+<div class="mb-lg">
+<h1 class="font-h1 text-h1 text-on-background mb-2">Secure Checkout</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Review your premium selections and complete your order.</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12">
+<!-- Left Column: Cart Items -->
+<div class="lg:col-span-7 space-y-6">
+<h2 class="font-h2 text-h2 text-on-background border-b border-white/5 pb-4 mb-6">Your Cart (3 items)</h2>
+<!-- Cart Item 1 -->
+<div class="glass-panel rounded-xl p-4 flex gap-6 items-center group transition-colors hover:bg-[#1E1E1E]">
+<div class="w-24 h-24 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-high">
+<img alt="Organic Avocados" class="w-full h-full object-cover" data-alt="Close-up of fresh, dark green organic avocados sliced in half revealing bright yellow-green center, dramatic dark background spotlighting the fresh produce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYQ6aMSRqiNvQ6GxNFl57YhfwkSNsaco1nl_wOENSxp8No36Uifn_Al3PzxsNBvVeVobZO6lViC8ZC6NzxEwbR7XSq8kLz1dY0tWs4sJuffaNV9Y-QdanrVsSkzkB-sEJSc_HJB2HDViUp0XU5M_erCGbT-G9RUg9mdXq6mMh4h3ivsVJSTiN0ySNrHVPZ1sfzf30YkX-UhoXFdIIj3gbPfb5HIN57c-14PPvb75UFlbXgrszfxQ4CtcUlIellA9jnVq5FGPFWxTwC"/>
+<div class="absolute top-0 right-0 bg-tertiary-container px-2 py-1 rounded-bl-lg">
+<span class="text-[10px] font-bold text-on-tertiary uppercase tracking-wider">Organic</span>
+</div>
+</div>
+<div class="flex-grow flex flex-col justify-between h-full py-1">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-h3 text-[18px] text-on-background mb-1 group-hover:text-primary transition-colors">Hass Avocados</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Farm Fresh • Mexico</p>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors p-1 rounded-full hover:bg-white/5">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-auto">
+<div class="flex items-center gap-3 bg-surface-container-high rounded-full px-2 py-1 border border-white/5">
+<button class="w-6 h-6 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="font-body-md text-on-background font-medium w-4 text-center">4</span>
+<button class="w-6 h-6 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<div class="font-h3 text-[20px] text-primary">$12.00</div>
+</div>
+</div>
+</div>
+<!-- Cart Item 2 -->
+<div class="glass-panel rounded-xl p-4 flex gap-6 items-center group transition-colors hover:bg-[#1E1E1E]">
+<div class="w-24 h-24 rounded-lg overflow-hidden shrink-0 relative bg-surface-container-high">
+<img alt="Artisan Sourdough" class="w-full h-full object-cover" data-alt="Rustic artisan sourdough bread loaf with a crispy crust dusted with flour, sitting on a dark stone slab with subtle moody directional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj6l30w6-7Fy_kbkjiUQooZBUcRmJAj6F7L49HDbATw_qUHv-tjKBJ4ysYYA12MNAMqodb5tISZlD8k7iCiUD_L5B5wvaMj456aMRC_8Fuw5XlOYVDuPSBzUQsx5rOQr6cZM4heY92exOe6Ff2o0OJKdzefaI7EDnBvX-OYjr_fxuDA9Aqp5TieECVse6CapRXTtWU2N0eBRqN7XG7HnvNY41i7mLL0uiI8ARtjobTPrSus7xJb9roWK6Erxr6FB1-dAdBgcsan9y3"/>
+<div class="absolute top-0 right-0 bg-tertiary-container px-2 py-1 rounded-bl-lg">
+<span class="text-[10px] font-bold text-on-tertiary uppercase tracking-wider">Fresh Baked</span>
+</div>
+</div>
+<div class="flex-grow flex flex-col justify-between h-full py-1">
+<div class="flex justify-between items-start mb-2">
+<div>
+<h3 class="font-h3 text-[18px] text-on-background mb-1 group-hover:text-primary transition-colors">Rustic Sourdough</h3>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Local Bakery</p>
+</div>
+<button class="text-on-surface-variant hover:text-error transition-colors p-1 rounded-full hover:bg-white/5">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex justify-between items-center mt-auto">
+<div class="flex items-center gap-3 bg-surface-container-high rounded-full px-2 py-1 border border-white/5">
+<button class="w-6 h-6 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">remove</span>
+</button>
+<span class="font-body-md text-on-background font-medium w-4 text-center">1</span>
+<button class="w-6 h-6 flex items-center justify-center rounded-full text-on-surface-variant hover:text-primary hover:bg-white/5 transition-colors">
+<span class="material-symbols-outlined text-[16px]">add</span>
+</button>
+</div>
+<div class="font-h3 text-[20px] text-primary">$8.50</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Checkout Summary & Details -->
+<div class="lg:col-span-5 relative">
+<!-- Sticky Container for Desktop -->
+<div class="sticky top-6 flex flex-col gap-6">
+<!-- Order Summary Card -->
+<div class="glass-panel rounded-xl p-6 ambient-shadow">
+<h2 class="font-h3 text-[20px] text-on-background mb-6">Order Summary</h2>
+<div class="space-y-4 font-body-md text-body-md text-on-surface-variant border-b border-white/5 pb-6">
+<div class="flex justify-between">
+<span>Subtotal</span>
+<span class="text-on-background">$20.50</span>
+</div>
+<div class="flex justify-between">
+<span>Premium Delivery</span>
+<span class="text-on-background">$5.00</span>
+</div>
+<div class="flex justify-between text-primary">
+<span>Membership Discount</span>
+<span>-$2.00</span>
+</div>
+</div>
+<div class="flex justify-between items-center pt-6 mb-8">
+<span class="font-h3 text-[22px] text-on-background">Total</span>
+<span class="font-h2 text-[28px] text-primary">$23.50</span>
+</div>
+<button class="w-full bg-primary hover:bg-primary-fixed transition-colors text-on-primary font-h3 text-[18px] py-4 rounded-lg flex justify-center items-center gap-2 shadow-[0_0_20px_rgba(75,226,119,0.3)]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">lock</span>
+                            Complete Purchase
+                        </button>
+<p class="text-center font-label-sm text-label-sm text-on-surface-variant mt-4 flex items-center justify-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified_user</span>
+                            256-bit encrypted secure checkout
+                        </p>
+</div>
+<!-- Payment Information Mini-Form -->
+<div class="glass-panel rounded-xl p-6">
+<h3 class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-4">Payment Details</h3>
+<div class="space-y-4">
+<div>
+<label class="sr-only">Card Number</label>
+<div class="relative">
+<span class="absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant material-symbols-outlined">credit_card</span>
+<input class="w-full input-glass rounded-lg py-3 pl-10 pr-4 text-on-background font-body-md placeholder:text-on-surface-variant" placeholder="Card Number" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="sr-only">Expiry</label>
+<input class="w-full input-glass rounded-lg py-3 px-4 text-on-background font-body-md placeholder:text-on-surface-variant text-center" placeholder="MM/YY" type="text"/>
+</div>
+<div>
+<label class="sr-only">CVC</label>
+<input class="w-full input-glass rounded-lg py-3 px-4 text-on-background font-body-md placeholder:text-on-surface-variant text-center" placeholder="CVC" type="text"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer (Suppressed on Checkout Flow to maintain focus) -->
+<footer class="w-full py-8 text-center border-t border-white/5 mt-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2024 Shah Kabir Grocery Store. Secure Checkout.</p>
+</footer>
+</body></html>
